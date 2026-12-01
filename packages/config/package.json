@@ -33,7 +33,7 @@
     "vite": "^8.3.8"
   },
   "devDependencies": {
-    "astro": "^7.4.10",
+    "astro": "^7.4.13",
     "eslint": "^10.14.0",
     "typescript": "^6.0.3"
   }
