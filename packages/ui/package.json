@@ -27,7 +27,7 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@psyber/config": "workspace:*",
-    "astro": "^7.4.10",
+    "astro": "^7.4.13",
     "lucide-static": "^1.71.0",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3"
