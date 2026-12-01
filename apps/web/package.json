@@ -26,6 +26,6 @@
     "@tailwindcss/vite": "^4.3.5",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
-    "wrangler": "^4.160.0"
+    "wrangler": "^4.169.0"
   }
 }
